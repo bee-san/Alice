@@ -1,4 +1,7 @@
 # What is Alice?
+
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 Alice is a (software) friend designed to help you create better blog posts.
 
 Alice is what I use personally on [skerritt.blog](skerritt.blog) to write better posts.
